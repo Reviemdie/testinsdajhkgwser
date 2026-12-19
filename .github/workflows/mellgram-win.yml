@@ -99,6 +99,7 @@ jobs:
       - name: Prepare dependencies (Release)
         run: |
           set CARGO_INCREMENTAL=0
+          set SKIP_DUMPSYMS=1
           %TBUILD%\tdesktop\Telegram\build\prepare\win.bat silent
 
       - name: Configure & build MellGram (Release x64)
